@@ -1,0 +1,5 @@
+# Ignore all node dependencies
+/node_modules
+
+# Slack Bot Project Secrets
+.env
